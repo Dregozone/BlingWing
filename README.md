@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived — 18 December 2026.** This is completed client work and is no longer maintained. The repository is read-only and kept for reference; it no longer receives dependency or security updates.
+
 # BlingWing Jewelery website Catalog that showcases Jewelery items grouped into their collections.
 
 This a Symfony application, using Doctrine as ORM and Twig for templating.
